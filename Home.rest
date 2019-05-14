@@ -7,5 +7,4 @@ Time-Sensitive Networking MAC
    :maxdepth: 2
    :numbered:
 
-   doc/tsnmac
 
